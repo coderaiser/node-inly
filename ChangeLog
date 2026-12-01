@@ -1,3 +1,20 @@
+2026.12.02, v6.0.0
+
+feature:
+- 578bc13 inly: yargs-parser v22.0.0
+- f51f7f2 inly: try-to-catch v4.1.0
+- cefebd6 inly: try-catch v4.1.1
+- 74ff224 inly: through2 v5.0.13
+- b101a75 inly: supertape v13.6.2
+- 010b0e5 inly: putout v42.26.7
+- ff1e8da inly: onezip v7.0.3
+- 5f3c281 inly: madrun v13.0.4
+- fb30309 inly: glob v15.0.0
+- a9b4c1c inly: eslint-plugin-putout v31.5.0
+- 1f27d0e inly: eslint v10.16.0
+- 3039d51 inly: superc8 v12.7.0
+- 76be267 migrate to ESM
+
 2024.02.01, v5.0.1
 
 fix:
