@@ -26,7 +26,7 @@
     "through2": "^5.0.13",
     "try-to-catch": "^4.1.0",
     "unbzip2-stream": "^1.0.11",
-    "yargs-parser": "^21.1.1"
+    "yargs-parser": "^22.0.0"
   },
   "devDependencies": {
     "eslint": "^10.16.0",
