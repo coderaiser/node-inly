@@ -1,14 +1,13 @@
-'use strict';
+import {once} from 'node:events';
+import {tmpdir} from 'node:os';
+import {sep} from 'node:path';
+import {mkdtempSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {tryCatch} from 'try-catch';
+import {test} from 'supertape';
+import inly from '..';
 
-const tryCatch = require('try-catch');
-const {once} = require('events');
-const {tmpdir} = require('os');
-const {sep} = require('path');
-const {mkdtempSync} = require('fs');
-
-const test = require('supertape');
-const inly = require('..');
-
+const __filename = fileURLToPath(import.meta.url);
 const tmp = () => mkdtempSync(tmpdir() + sep);
 
 test('inly: extract: no args', (t) => {

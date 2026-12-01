@@ -7,7 +7,7 @@
 [LicenseURL]: https://tldrlegal.com/license/mit-license "MIT License"
 [LicenseIMGURL]: https://img.shields.io/badge/license-MIT-317BF9.svg?style=flat
 [CoverageURL]: https://coveralls.io/github/coderaiser/node-inly?branch=master
-[CoverageIMGURL]: https://coveralls.io/repos/coderaiser/node-inly/badge.svg?branch=master\&service=github
+[CoverageIMGURL]: https://coveralls.io/repos/coderaiser/node-inly/badge.svg?branch=master&service=github
 
 Extract .zip, .gz, .bz2, .tar, tar.gz, tar.bz2, .tgz, .tbz2 archives with emitter.
 
@@ -47,8 +47,9 @@ npm i inly --save
 - `to` - path to directory where files would be stored.
 
 ```js
+const path = require('node:path');
 const inly = require('inly');
-const path = require('path');
+
 const cwd = process.cwd();
 const name = 'pipe.zip';
 const to = `${cwd}/pipe-io`;

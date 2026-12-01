@@ -1,20 +1,16 @@
-'use strict';
-
-const {once} = require('events');
-const {tmpdir} = require('os');
-const {sep, join} = require('path');
-
-const {
+import {once} from 'node:events';
+import {tmpdir} from 'node:os';
+import {sep, join} from 'node:path';
+import {
     readFileSync,
     unlinkSync,
     rmdirSync,
     mkdtempSync,
-} = require('fs');
+} from 'node:fs';
+import {test} from 'supertape';
+import inly from '..';
 
-const test = require('supertape');
-const inly = require('..');
-
-const fixture = join(__dirname, 'fixture');
+const fixture = new URL('fixture', import.meta.url).pathname;
 
 test('inly: extract: gzip', async (t) => {
     const to = mkdtempSync(tmpdir() + sep);

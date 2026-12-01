@@ -1,19 +1,16 @@
-'use strict';
-
-const {once} = require('events');
-const {tmpdir} = require('os');
-const {sep, join} = require('path');
-
-const {
+import {once} from 'node:events';
+import {tmpdir} from 'node:os';
+import {sep, join} from 'node:path';
+import {
     readFileSync,
     unlinkSync,
     rmdirSync,
     mkdtempSync,
-} = require('fs');
+} from 'node:fs';
+import {test} from 'supertape';
+import extract from '..';
 
-const test = require('supertape');
-const extract = require('..');
-const fixture = join(__dirname, 'fixture');
+const fixture = new URL('fixture', import.meta.url).pathname;
 
 test('tar: extract: error: file not found', async (t) => {
     const expect = `ENOENT: no such file or directory, open 'hello.tar.gz'`;
@@ -74,7 +71,7 @@ test('tar: extract: bz2', async (t) => {
 
 test('tar: extract: tar', async (t) => {
     const to = mkdtempSync(tmpdir() + sep);
-    const fixture = join(__dirname, 'fixture');
+    const fixture = new URL('fixture', import.meta.url).pathname;
     const from = join(fixture, 'fixture.tar');
     const extracter = extract(from, to);
     

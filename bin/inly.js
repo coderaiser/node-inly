@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 
-'use strict';
+import process from 'node:process';
+import {createRequire} from 'node:module';
+import glob from 'glob';
+import yargsParser from 'yargs-parser';
+import inly from '..';
 
-const process = require('node:process');
-const inly = require('..');
-const glob = require('glob');
+const require = createRequire(import.meta.url);
 const {argv} = process;
-
-const args = require('yargs-parser')(argv.slice(2), {
+const args = yargsParser(argv.slice(2), {
     alias: {
         v: 'version',
         h: 'help',
@@ -34,7 +35,7 @@ function extract(file) {
     });
     
     packer.on('progress', (percent) => {
-        process.stdout.write('\r' + percent + '%');
+        process.stdout.write(`\r${percent}%`);
     });
     
     packer.on('end', () => {
@@ -58,9 +59,7 @@ function version() {
     console.log('v' + info().version);
 }
 
-function info() {
-    return require('../package');
-}
+const info = () => require('../package');
 
 function help() {
     const bin = require('../help');
