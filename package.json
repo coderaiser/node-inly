@@ -1,7 +1,7 @@
 {
   "name": "inly",
   "version": "5.0.1",
-  "type": "commonjs",
+  "type": "module",
   "description": "extract .zip, .gz, .bz2, .tar, .tar.gz, .tgz, .tbz2",
   "main": "lib/inly.js",
   "bin": {
@@ -40,11 +40,11 @@
     "try-catch": "^3.0.1"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/coderaiser/node-inly"
+    "url": "git+https://github.com/coderaiser/node-inly"
   },
   "keywords": [
     "extract",
