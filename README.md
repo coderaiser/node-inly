@@ -30,7 +30,7 @@ Options:
 
 ## Local
 
-`inly` could be used localy. It will emit event on every packed/extracted file.
+`inly` could be used locally. It will emit event on every packed/extracted file.
 Good for making progress bars.
 
 ## Install

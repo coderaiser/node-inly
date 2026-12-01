@@ -15,9 +15,9 @@ const fixture = new URL('fixture', import.meta.url).pathname;
 test('inly: extract: bz2', async (t) => {
     const to = mkdtempSync(tmpdir() + sep);
     const from = join(fixture, 'fixture.txt.bz2');
-    const extracter = inly(from, to);
+    const extracted = inly(from, to);
     
-    await once(extracter, 'end');
+    await once(extracted, 'end');
     
     const pathUnpacked = join(to, 'fixture.txt');
     const pathFixture = join(fixture, 'fixture.txt');
@@ -35,9 +35,9 @@ test('inly: extract: bz2', async (t) => {
 test('inly: extract: bz2: error: empty', async (t) => {
     const error = 'archive is empty';
     const from = join(fixture, 'empty.bz2');
-    const extracter = inly(from, 'ss');
+    const extracted = inly(from, 'ss');
     
-    const [e] = await once(extracter, 'error');
+    const [e] = await once(extracted, 'error');
     
     t.equal(e.message, error, 'should extract file');
     t.end();
@@ -45,9 +45,9 @@ test('inly: extract: bz2: error: empty', async (t) => {
 
 test('inly: extract: bz2: error: not found', async (t) => {
     const error = `ENOENT: no such file or directory, stat 'not-found.bz2'`;
-    const extracter = inly('not-found.bz2', 'ss');
+    const extracted = inly('not-found.bz2', 'ss');
     
-    const [e] = await once(extracter, 'error');
+    const [e] = await once(extracted, 'error');
     
     t.equal(e.message, error, 'should extract file');
     t.end();
@@ -56,9 +56,9 @@ test('inly: extract: bz2: error: not found', async (t) => {
 test('inly: extract: bz2: error: EACCESS', async (t) => {
     const error = `ENOENT: no such file or directory, open 'not-found/fixture.txt'`;
     const from = join(fixture, 'fixture.txt.bz2');
-    const extracter = inly(from, 'not-found');
+    const extracted = inly(from, 'not-found');
     
-    const [e] = await once(extracter, 'error');
+    const [e] = await once(extracted, 'error');
     
     t.equal(e.message, error, 'should extract file');
     t.end();
