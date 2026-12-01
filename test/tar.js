@@ -8,7 +8,7 @@ import {
     mkdtempSync,
 } from 'node:fs';
 import {test} from 'supertape';
-import extract from '..';
+import {inly as extract} from '../lib/inly.js';
 
 const fixture = new URL('fixture', import.meta.url).pathname;
 

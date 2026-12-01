@@ -47,8 +47,8 @@ npm i inly --save
 - `to` - path to directory where files would be stored.
 
 ```js
-const path = require('node:path');
-const inly = require('inly');
+import path from 'node:path';
+import {inly} from 'inly';
 
 const cwd = process.cwd();
 const name = 'pipe.zip';

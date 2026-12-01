@@ -8,7 +8,7 @@ import {
     mkdtempSync,
 } from 'node:fs';
 import {test} from 'supertape';
-import inly from '..';
+import {inly} from '../lib/inly.js';
 
 const fixture = new URL('fixture', import.meta.url).pathname;
 
@@ -32,7 +32,7 @@ test('inly: extract: zip', async (t) => {
 });
 
 test('inly: extract: zip: empty: error', async (t) => {
-    const error = 'end of central directory record signature not found';
+    const error = 'End of central directory record signature not found. Either not a zip file, or file is truncated.';
     const from = join(fixture, 'empty.zip');
     const extracter = inly(from, 'hello');
     const [e] = await once(extracter, 'error');

@@ -4,10 +4,11 @@ import process from 'node:process';
 import {createRequire} from 'node:module';
 import glob from 'glob';
 import yargsParser from 'yargs-parser';
-import inly from '..';
+import inly from '../lib/inly.js';
 
 const require = createRequire(import.meta.url);
 const {argv} = process;
+
 const args = yargsParser(argv.slice(2), {
     alias: {
         v: 'version',

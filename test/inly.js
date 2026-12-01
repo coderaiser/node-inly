@@ -5,7 +5,7 @@ import {mkdtempSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {tryCatch} from 'try-catch';
 import {test} from 'supertape';
-import inly from '..';
+import {inly} from '../lib/inly.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const tmp = () => mkdtempSync(tmpdir() + sep);
