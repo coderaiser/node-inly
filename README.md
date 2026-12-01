@@ -9,7 +9,10 @@
 [CoverageURL]: https://coveralls.io/github/coderaiser/node-inly?branch=master
 [CoverageIMGURL]: https://coveralls.io/repos/coderaiser/node-inly/badge.svg?branch=master&service=github
 
-Extract .zip, .gz, .bz2, .tar, tar.gz, tar.bz2, .tgz, .tbz2 archives with emitter.
+Extract .zip, .gz, .bz2, .tar, tar.gz, tar.bz2, .tgz, .tbz2, .rar archives with emitter.
+
+`.rar` support is extraction only, the same as every other format here: `inly` does
+not create archives of any kind.
 
 ## Global
 
@@ -81,6 +84,13 @@ In case of starting example output should be similar to (but with additional eve
 67%
 100%
 done
+```
+
+The same call works for `.rar` archives, with no change beyond the file name:
+
+```js
+const from = path.join(cwd, 'pipe.rar');
+const extract = inly(from, to);
 ```
 
 ## Related

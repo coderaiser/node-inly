@@ -2,7 +2,7 @@
   "name": "inly",
   "version": "6.0.0",
   "type": "module",
-  "description": "extract .zip, .gz, .bz2, .tar, .tar.gz, .tgz, .tbz2",
+  "description": "extract .zip, .gz, .bz2, .tar, .tar.gz, .tgz, .tbz2, .rar",
   "main": "lib/inly.js",
   "bin": {
     "inly": "bin/inly.js"
@@ -21,9 +21,11 @@
     "bizzy": "^3.0.0",
     "glob": "^15.0.0",
     "jaguar": "^6.0.0",
+    "node-unrar-js": "^2.0.2",
     "onezip": "^7.0.3",
     "pipe-io": "^4.0.0",
     "through2": "^5.0.13",
+    "try-catch": "^4.1.1",
     "try-to-catch": "^4.1.0",
     "unbzip2-stream": "^1.0.11",
     "yargs-parser": "^22.0.0"
@@ -35,8 +37,7 @@
     "nodemon": "^3.0.3",
     "putout": "^42.26.7",
     "superc8": "^12.7.0",
-    "supertape": "^13.6.2",
-    "try-catch": "^4.1.1"
+    "supertape": "^13.6.2"
   },
   "engines": {
     "node": ">=22"
@@ -57,6 +58,7 @@
     "tar.gz",
     "tar.bz2",
     "tbz2",
+    "rar",
     "unzip"
   ],
   "author": "coderaiser <mnemonic.enemy@gmail.com> (http://coderaiser.github.io/)",
