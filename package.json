@@ -30,12 +30,11 @@
   },
   "devDependencies": {
     "eslint": "^8.56.0",
-    "eslint-plugin-n": "^16.6.2",
     "eslint-plugin-putout": "^22.3.1",
     "madrun": "^10.0.1",
     "nodemon": "^3.0.3",
-    "nyc": "^15.0.0",
     "putout": "^35.0.1",
+    "superc8": "^12.7.0",
     "supertape": "^10.0.0",
     "try-catch": "^3.0.1"
   },
