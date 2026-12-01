@@ -31,7 +31,7 @@
   "devDependencies": {
     "eslint": "^10.16.0",
     "eslint-plugin-putout": "^31.5.0",
-    "madrun": "^10.0.1",
+    "madrun": "^13.0.4",
     "nodemon": "^3.0.3",
     "putout": "^35.0.1",
     "superc8": "^12.7.0",
