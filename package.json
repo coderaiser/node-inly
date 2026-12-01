@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "bizzy": "^3.0.0",
-    "glob": "^10.3.10",
+    "glob": "^15.0.0",
     "jaguar": "^6.0.0",
     "onezip": "^6.0.2",
     "pipe-io": "^4.0.0",
