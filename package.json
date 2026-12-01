@@ -23,7 +23,7 @@
     "jaguar": "^6.0.0",
     "onezip": "^7.0.3",
     "pipe-io": "^4.0.0",
-    "through2": "^4.0.2",
+    "through2": "^5.0.13",
     "try-to-catch": "^3.0.0",
     "unbzip2-stream": "^1.0.11",
     "yargs-parser": "^21.1.1"
